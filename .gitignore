@@ -1,0 +1,7 @@
+/target
+/release-assets
+*.log
+*.exe
+lan-gui-config.json
+OpenHL-LAN-Launcher
+SHA256SUMS.txt
